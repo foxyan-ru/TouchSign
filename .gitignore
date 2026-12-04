@@ -1,8 +1,8 @@
 # Build artifacts
 /bin/
 /dist/
-touchsign
-touchsign.exe
+/touchsign
+/touchsign.exe
 *.exe
 *.test
 *.out
